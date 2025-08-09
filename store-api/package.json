@@ -1,0 +1,35 @@
+{
+  "name": "store-api",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev:server": "ts-node ./src/index.ts",
+    "dev:worker": "ts-node ./src/index-worker.ts",
+    "dev": "concurrently npm:dev:*",
+    "build": "tsc",
+    "start:server": "node ./dist/index.js",
+    "start:worker": "node ./dist/index-worker.js",
+    "start": "concurrently npm:start:*",
+    "test:server": "ts-node ./src/test-server.ts"
+  },
+  "dependencies": {
+    "@vendure/admin-ui-plugin": "3.4.0",
+    "@vendure/asset-server-plugin": "3.4.0",
+    "@vendure/core": "3.4.0",
+    "@vendure/email-plugin": "3.4.0",
+    "@vendure/graphiql-plugin": "3.4.0",
+    "dotenv": "17.2.1",
+    "pg": "8.16.3"
+  },
+  "devDependencies": {
+    "@swc/core": "^1.13.3",
+    "@vendure/cli": "3.4.0",
+    "@vendure/create": "^3.4.0",
+    "@vendure/testing": "^3.4.0",
+    "concurrently": "9.2.0",
+    "graphql-tag": "^2.12.6",
+    "typescript": "5.8.2",
+    "unplugin-swc": "^1.5.5",
+    "vitest": "^3.2.4"
+  }
+}
